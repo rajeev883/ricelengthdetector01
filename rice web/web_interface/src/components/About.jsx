@@ -104,7 +104,7 @@ const AboutPage = () => {
         </div>
       </section>
 
-      <section className="py-16 bg-rice-100">
+      {/* <section className="py-16 bg-rice-100">
         <div className="container">
           <h2 className="text-3xl font-bold mb-8 text-center">
             Recognition & Partnerships
@@ -121,7 +121,7 @@ const AboutPage = () => {
                 <li>• University Research Excellence Grant Recipient</li>
               </ul>
             </div>
-            {/* <div className="bg-white p-6 rounded-lg shadow-sm">
+           <div className="bg-white p-6 rounded-lg shadow-sm">
               <div className="flex items-center mb-4">
                 <Users size={24} className="text-leaf-600 mr-3" />
                 <h3 className="text-xl font-semibold">Partners</h3>
@@ -132,10 +132,10 @@ const AboutPage = () => {
                 <li>• Global Rice Quality Assessment Initiative</li>
                 <li>• Agricultural Technology Consortium</li>
               </ul>
-            </div> */}
+            </div> 
           </div>
         </div>
-      </section>
+      </section> */}
     </div>
   );
 };
