@@ -6,7 +6,11 @@ Measures the length of every rice grain in a photo, in millimetres, using OpenCV
 
 **Built with:** Python, OpenCV, NumPy, PyQt5, Matplotlib. The project website uses React, Vite and Tailwind CSS.
 
-**[Demo video (28 s)](website/assets/video_1.mp4)**
+## Demo
+
+[![Screen recording of the app opening two photos and measuring the grains](docs/images/demo.gif)](website/assets/video_1.mp4)
+
+*Shown at double speed, recorded on an earlier version of the app window. [Full recording (28 s)](website/assets/video_1.mp4).*
 
 ## Why
 
