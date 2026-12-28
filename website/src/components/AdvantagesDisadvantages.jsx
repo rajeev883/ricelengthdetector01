@@ -14,12 +14,12 @@ const AdvantagesDisadvantages = () => {
     {
       icon: <Clock size={24} className="text-green-600" />,
       title: "Time Efficiency",
-      description: "Processes hundreds of grains in seconds compared to hours of manual measurement."
+      description: "Measures every detected grain in a photo at once instead of one at a time by hand."
     },
     {
       icon: <Ruler size={24} className="text-green-600" />,
       title: "Measurement Consistency",
-      description: "Eliminates human error and provides consistent, reproducible measurements."
+      description: "The same photo always gives the same measurements."
     },
     {
       icon: <Users size={24} className="text-green-600" />,
@@ -29,7 +29,7 @@ const AdvantagesDisadvantages = () => {
     {
       icon: <FileText size={24} className="text-green-600" />,
       title: "Comprehensive Data",
-      description: "Generates detailed statistics and distributions automatically."
+      description: "Lists every grain length with counts and percentages per category."
     }
   ];
   

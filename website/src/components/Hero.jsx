@@ -1,4 +1,4 @@
-import { ArrowRight, Github, FileText, Newspaper } from "lucide-react";
+import { ArrowRight, Github, Newspaper } from "lucide-react";
 import { useState } from "react";
 
 const Hero = () => {
@@ -14,28 +14,18 @@ const Hero = () => {
             Rice Grain Length Detection System
           </h1>
           <p className="text-xl md:text-2xl text-rice-100 mb-8">
-            Advanced computer vision solution for precise rice grain
-            measurements and analysis.
+            Measure every rice grain in a photo with OpenCV.
           </p>
 
           <div className="flex flex-wrap gap-4">
             <a
-              href="https://github.com"
+              href="https://github.com/rajeev883/ricelengthdetector01"
               target="_blank"
               rel="noopener noreferrer"
               className="btn bg-leaf-600 hover:bg-leaf-700 text-white"
             >
               <Github className="mr-2" size={20} />
               View on GitHub
-            </a>
-            <a
-              href="/report.pdf"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="btn bg-white hover:bg-rice-100 text-gray-900"
-            >
-              <FileText className="mr-2" size={20} />
-              Read Report
             </a>
             <button
               onClick={() => setShowPaperModal(true)}

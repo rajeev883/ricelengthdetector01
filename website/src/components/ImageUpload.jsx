@@ -16,12 +16,12 @@ const ImageUpload = () => {
     {
       title: "Length Measurement",
       description:
-        "Precise measurements are taken for each grain's length and width.",
+        "A rotated rectangle gives each grain's length, scaled by the reference strip.",
     },
     {
       title: "Analysis",
       description:
-        "Statistical analysis provides comprehensive grain size distribution data.",
+        "Grains are counted and grouped as short, medium or long.",
     },
   ];
 
@@ -31,10 +31,7 @@ const ImageUpload = () => {
         <div className="text-center mb-12 animated-element">
           <h2 className="text-3xl font-bold mb-4">See It In Action</h2>
           <p className="max-w-2xl mx-auto text-gray-600">
-            Watch our advanced computer vision system accurately measure rice
-            grain lengths in real-time. The process is fully automated,
-            providing instant, precise measurements for multiple grains
-            simultaneously.
+            A screen recording of the desktop app measuring every grain in a photo.
           </p>
         </div>
 
@@ -54,7 +51,7 @@ const ImageUpload = () => {
                 muted
                 controlsList="nodownload noremoteplayback nofullscreen"
                 className="w-full h-full object-cover rounded-lg"
-                poster="https://via.placeholder.com/800x450.png?text=Video+Preview"
+                
                 onContextMenu={(e) => e.preventDefault()}
                 onClick={(e) => {
                   if (e.currentTarget.paused) {
@@ -107,11 +104,6 @@ const ImageUpload = () => {
               ))}
             </div>
           </div>
-        </div>
-
-        <div className="mt-8 text-center text-sm text-gray-500 animated-element">
-          Note: This is a demonstration visualization. The actual system
-          processes images in real-time.
         </div>
       </div>
     </section>

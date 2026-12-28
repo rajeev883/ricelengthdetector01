@@ -7,7 +7,7 @@ import imgaqui from "../../assets/imgaqui.jpg";
 const ScreenshotGallery = () => {
   const [currentIndex, setCurrentIndex] = useState(0);
 
-  // In a real application, these would be actual screenshots of your system
+  
   const screenshots = [
     {
       src: uiimage,
@@ -16,18 +16,18 @@ const ScreenshotGallery = () => {
     },
     {
       src: grainslength,
-      alt: "Statistical analysis dashboard",
-      caption: "Statistical dashboard with grain measurement data",
+      alt: "Grain count and length categories",
+      caption: "Grain count and length categories",
     },
     {
       src: outputimg,
-      alt: "Rice variety classification",
+      alt: "Rice grains labelled with their lengths",
       caption: "Output Image showing length of grain in millimetre ",
     },
     {
       src: imgaqui,
-      alt: "System setup and calibration",
-      caption: "System setup and calibration process",
+      alt: "Illustration of image capture",
+      caption: "Illustration of image capture",
     },
   ];
 
